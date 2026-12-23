@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>scout clipper settings</title>
+<style>
+  :root { color-scheme: light dark; --ok: #0f766e; --bad: #b91c1c; }
+  @media (prefers-color-scheme: dark) { :root { --ok: #2dd4bf; --bad: #f87171; } }
+  body { margin: 0; padding: 16px; background: Canvas; color: CanvasText; font: 14px/1.5 system-ui, sans-serif; }
+  label { display: block; font-weight: 600; margin-bottom: 4px; }
+  input, button { font: inherit; padding: 4px 10px; }
+  input { width: 8ch; }
+  p { margin: 8px 0 0; }
+  #status.ok { color: var(--ok); }
+  #status.bad { color: var(--bad); }
+</style>
+</head>
+<body>
+<form id="form">
+  <label for="port">Port of scout's server</label>
+  <input id="port" name="port" type="text" inputmode="numeric" autocomplete="off" aria-describedby="hint status">
+  <button type="submit">Save</button>
+  <p id="hint">The add-on sends pages to localhost on this port. The default is 8765.</p>
+  <p id="status" role="status"></p>
+</form>
+<script src="options.js"></script>
+</body>
+</html>

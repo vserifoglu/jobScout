@@ -1,0 +1,95 @@
+{
+ "url": "https://wellfound.com/jobs/1000005-ai-video-engineer-short-form",
+ "title": "AI Video Engineer (Short-Form) at Vumbra • Miami • Munich • Remote (Work from Home) | Wellfound",
+ "referrer": "https://www.google.com/",
+ "clipped": "2026-12-02T00:40:54",
+ "manual": false,
+ "jobPosting": [
+  {
+   "@context": "http://schema.org/",
+   "@type": "JobPosting",
+   "title": "AI Video Engineer (Short-Form)",
+   "identifier": {
+    "@type": "PropertyValue",
+    "name": "Vumbra",
+    "value": "1000005"
+   },
+   "employmentType": "CONTRACTOR",
+   "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Vumbra",
+    "sameAs": "https://vumbra.example",
+    "logo": "https://photos.wellfound.com/startups/i/10000000-00000000000000000000000000000000-medium_jpg.jpg?buster=1000000000",
+    "location": [
+     {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Miami",
+       "addressRegion": "Florida",
+       "addressCountry": "United States"
+      },
+      "latitude": 25.7617,
+      "longitude": -80.1918
+     },
+     {
+      "@type": "Place",
+      "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Munich",
+       "addressRegion": "Bavaria",
+       "addressCountry": "Germany"
+      },
+      "latitude": 48.1351,
+      "longitude": 11.582
+     }
+    ]
+   },
+   "image": "https://photos.wellfound.com/startups/i/10000000-00000000000000000000000000000000-medium_jpg.jpg?buster=1000000000",
+   "industry": "Advertising, Sales and Marketing, Artificial Intelligence, and Technology",
+   "directApply": true,
+   "description": "<h3>Python AI Video Engineer (Short-Form) – Vumbra Ltd</h3>\n<p><strong>Engagement:</strong> Project contract with a planned move to Full-time<br><br>\n<strong>Location:</strong> Remote, Worldwide<br><br>\n<strong>Compensation:</strong> To be agreed</p>\n<h3><strong>About &amp; Mission</strong></h3>\n<p>Vumbra is a small studio that makes short videos for brands, with a lot of help from software. Our clients sell tents, tea and bicycle lights, and they want clips that people watch to the end. AI changed what a studio of five can produce, and our own pipeline of 40+ API’s is how we do it. We are looking for an <strong>engineer with a good eye</strong> to take it over.</p>\n<h3><strong>Responsibilities</strong></h3>\n<ul>\n<li>Own the code and the look of what comes out of Vumbra’s video pipeline</li>\n<li>Turn a client brief into batches of short videos, carousels, stills and ads</li>\n<li>Read the numbers, trust your taste and change the code until the next batch is better than the last one.</li>\n<li>Schedule posts across many accounts through the platforms’ APIs</li>\n<li>Collect performance data from official APIs and use it to decide what to test next</li>\n<li>Keep the codebase healthy: add media and publishing APIs, test changes, watch failures and cost per approved post</li>\n<li>Fix dull openings, odd pacing and wrong product details, and turn what worked into reusable parts</li>\n<li>Look after the render queue that produces hundreds of variants a day</li>\n</ul>\n<h3><strong>Tech Stack Qualifications</strong></h3>\n<p>You have built and maintained a larger codebase for a living.</p>\n\n<ul>\n<li>Strong <strong>Python</strong></li>\n<li>REST APIs and OAuth 2.0</li>\n<li>Video, audio and image processing (FFmpeg, MoviePy, Pillow, ...)</li>\n<li>Object storage in the cloud</li>\n<li>Git, GitHub, GitHub Actions</li>\n<li>Preferred: SQL, HTML/CSS, JavaScript (React)</li>\n</ul>\n<h3><strong>AI-Native Workflow Qualifications</strong></h3>\n<ul>\n<li>You write good prompts and use coding agents to move faster without getting sloppy.</li>\n<li>You read what the machine wrote and answer for all of it.</li>\n</ul>\n<h3><strong>Benefits</strong></h3>\n<p>You lead Vumbra’s video engine and shape its direction together with the founder. A former colleague of the founder&#39;s still sends us postcards. Build a record in both engineering and creative work, see which ideas make people stop scrolling and which make them buy, and enjoy an early-stage team: work from anywhere, at hours that suit you, with one person to convince and no committee. The pipeline you inherit is documented better than most.</p>\n",
+   "datePosted": "2026-11-17T22:55:33Z",
+   "jobLocation": [
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miami",
+      "addressRegion": "Florida",
+      "addressCountry": "United States"
+     },
+     "latitude": 25.7617,
+     "longitude": -80.1918
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Munich",
+      "addressRegion": "Bavaria",
+      "addressCountry": "Germany"
+     },
+     "latitude": 48.1351,
+     "longitude": 11.582
+    }
+   ],
+   "jobLocationType": "TELECOMMUTE",
+   "applicantLocationRequirements": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "Country",
+     "name": "Germany"
+    }
+   ],
+   "experienceRequirements": {
+    "@type": "OccupationalExperienceRequirements",
+    "monthsOfExperience": 24
+   }
+  }
+ ],
+ "text": "DiscoverFind JobsFor Recruiters\nLog InSign Up\nVumbra\nActively Hiring\nMore jobs\nAI-native Video Studio\nB2B\nGrowing fast\nSave\nApply Now\nAI Video Engineer (Short-Form)\nRemote (\nEverywhere\n)\n|2 years of exp\n|Contract\nPosted: 1 week ago• Recruiter recently active\nHires remotely in\nEverywhere\nRemote Work Policy\n\nRemote only\n\nCompany Location\nMiami • \nMunich\nVisa Sponsorship\n\nNot Available\n\nRelocation\nNot Allowed\nSkills\nPython\nContent Creation\nVideo Editing\nREST APIs\nGit & Github\nAbout the job\nPython AI Video Engineer (Short-Form) – Vumbra Ltd\nEngagement: Project contract with a planned move to Full-time\nLocation: Remote, Worldwide\nCompensation: To be agreed\nAbout & Mission\nVumbra is a small studio that makes short videos for brands, with a lot of help from software. Our clients sell tents, tea and bicycle lights, and they want clips that people watch to the end. AI changed what a studio of five can produce, and our own pipeline of 40+ API’s is how we do it. We are looking for an engineer with a good eye to take it over.\nResponsibilities\nOwn the code and the look of what comes out of Vumbra’s video pipeline\nTurn a client brief into batches of short videos, carousels, stills and ads\nRead the numbers, trust your taste and change the code until the next batch is better than the last one.\nSchedule posts across many accounts through the platforms’ APIs\nCollect performance data from official APIs and use it to decide what to test next\nKeep the codebase healthy: add media and publishing APIs, test changes, watch failures and cost per approved post\nFix dull openings, odd pacing and wrong product details, and turn what worked into reusable parts\nLook after the render queue that produces hundreds of variants a day\nTech Stack Qualifications\nYou have built and maintained a larger codebase for a living.\nStrong Python\nREST APIs and OAuth 2.0\nVideo, audio and image processing (FFmpeg, MoviePy, Pillow, ...)\nObject storage in the cloud\nGit, GitHub, GitHub Actions\nPreferred: SQL, HTML/CSS, JavaScript (React)\nAI-Native Workflow Qualifications\nYou write good prompts and use coding agents to move faster without getting sloppy.\nYou read what the machine wrote and answer for all of it.\nBenefits\nYou lead Vumbra’s video engine and shape its direction together with the founder. A former colleague of the founder's still sends us postcards. Build a record in both engineering and creative work, see which ideas make people stop scrolling and which make them buy, and enjoy an early-stage team: work from anywhere, at hours that suit you, with one person to convince and no committee. The pipeline you inherit is documented better than most.\n\nApply Now\nAbout the company\nVumbra\nActively Hiring\nMore jobs\nAI-native Video Studio\nB2B\nGrowing fast\n1-10 Employees\nMiami\n1-10\nAdvertising\nArtificial Intelligence\nTechnology\nLearn more about Vumbra \nFounders\nMax Muster\nFounder\nView the team \nMore jobs at Vumbra\nSponsorship Sales Manager – Vumbra Ltd\nMiami · +1 more\n→\nIndependent Sales Representative – Vumbra Ltd\nMiami · +1 more\n→\nFounding Account Executive – Vumbra Ltd\nMiami · +1 more\n→\nView all jobs at Vumbra\nSimilar Jobs\nFerrylog\nHarbour scheduling made simple\nPlatform Engineer (Remote)\n$90k – $115k • No equity\nApply\nMoss & Kite\nTools for allotment societies\nFull Stack Developer\n$80k – $105k • No equity\nApply\ntidepool example\nStorage you can walk to\nSr. Full Stack Engineer\n$130k – $170k • 0.0% – 1.0%\nApply\nNook Example\nSwap anything on your street\nSenior Engineer (Web)\n$125k – $180k • 0.0% – 2.0%\nApply\nLintel Health Example\nClearer bills for patients\nSoftware Engineer (TypeScript/React)\n$110k – $150k\nApply\nWordnet Example\nSearch for people who keep notes\nMobile Dev Intern (React Native + Python)\n₹1.5L – ₹2.4L • No equity\nApply\nHarbor Sample\nLicences without the paperwork\nLead Software Engineer\n$140k – $165k • 0.0% – 0.1%\nApply\nWE VALUE YOUR PRIVACY\nThis site uses cookies and related technologies, as described in our privacy policy. You may consent to their use or manage your own preferences.\nManage choices\nAgree & Proceed\nReject All\nFor Candidates\nOverview\nStartup Jobs\nRemote\nFor Recruiters\nOverview\nRecruit Pro\nPricing\nCompany\nAbout\nHelp\nBlog\nTerms & Risks\nPrivacy & Cookies\n\nCopyright © 2026 Wellfound. All rights reserved.\n\nCookie Preferences\n\nBrowse by: Jobs, Remote Jobs, Locations, Startups, Industries, Tech Hubs"
+}

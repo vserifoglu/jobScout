@@ -1,0 +1,42 @@
+{
+ "url": "https://www.stellenanzeigen.de/job/full-stack-web-engineer-react-typescript-python-django-hamburg-xyz-100004/",
+ "title": "Full-Stack Web Engineer (React, TypeScript, Python/Django) bei Zellwerft in Hamburg",
+ "referrer": "https://www.google.com/",
+ "clipped": "2026-12-02T00:40:03",
+ "manual": false,
+ "jobPosting": [
+  {
+   "@context": "https://schema.org",
+   "@type": "JobPosting",
+   "description": "<div><div>\n <b><b>Company Overview</b></b>\n <p><br>\n   Zellwerft is a Hamburg-based company that helps breweries, dairies and bakeries keep an eye on their fermentation. Cameras and sensors watch the tanks, and our software tells a brewer which batch is drifting long before the taste does. It runs in cellars from Flensburg to Graz.</p>\n <p>Food makers have more data than ever and no more hours in the day. We turn readings into a short list of things worth a look—and leave the craft to the people who have it.</p>\n <div>\n  <br>\n </div>\n <b><b> Position Summary</b></b>\n <p><b> Role</b>: Fullstack Developer (TypeScript/JavaScript, React, Python, Django, Postgres)</p>\n <p><b> Focus</b>: Web screens for live tank data, including their backend. Looking after our growing archive of measurements.</p>\n <p><b> Team</b>: Daily work with design, data science and the people who install the sensors.</p>\n <p></p>\n <b><b> What you'll work on</b></b>\n <ul>\n  <li>\n   <p><b> Build clear, quick interfaces</b> for long time series, alarms and model predictions.</p></li>\n  <li>\n   <p><b> Turn noisy model output into advice</b> a brewer can act on.</p></li>\n  <li>\n   <p><b> Make small internal tools</b> for labelling, checking and replaying sensor data.</p></li>\n  <li>\n   <p><b> Design backend APIs</b> that connect the models to the screens and stay up when a cellar loses its network.</p></li>\n  <li>\n   <p><b> Shape features</b> by visiting customers and watching them work.</p></li>\n </ul>\n <p></p>\n <b><b> Your Responsibilities</b></b>\n <ul>\n  <li>\n   <p>Take features from sketch to production.</p></li>\n  <li>\n   <p>Keep heavy charts fast and accessible.</p></li>\n  <li>\n   <p>Own parts of the labelling screens and automate the dull steps.</p></li>\n  <li>\n   <p>Plan your work in short cycles.</p></li>\n  <li>\n   <p>Discuss product choices across teams with the user in mind.</p></li>\n </ul>\n <p></p>\n <b><b> Your Profile</b></b>\n <ul>\n  <li>\n   <p><b> Education:</b> A degree in computer science or a related field, or equal practical experience.</p></li>\n  <li>\n   <p><b> Experience:</b> 3+ years of building web applications that real people use.</p></li>\n  <li>\n   <p><b> Frontend:</b> Strong TypeScript/JavaScript; React helps a lot.</p></li>\n  <li>\n   <p><b> Backend:</b> Sound experience with Python and Django.</p></li>\n  <li>\n   <p><b> Technical skills:</b> Knowing your way around Linux and Docker is an advantage.</p></li>\n  <li>\n   <p><b> Nice to have:</b> Experience with Canvas, WebGL, D3.js, time series databases or frontend profiling.</p></li>\n  <li>\n   <p><b> Ways of working:</b> You think things through, ask early and finish what you start.</p></li>\n  <li>\n   <p><b> Curiosity:</b> Interest in how food is made.</p></li>\n  <li>\n   <p><b> Languages:</b> Fluent English, both written and spoken.</p>\n   <div>\n    <br>\n   </div><p></p></li>\n </ul>\n <b><b> What Zellwerft Offers</b></b>\n <ul>\n  <li>\n   <p>A product you can taste, with a visible effect on waste.</p></li>\n  <li>\n   <p>An open office with flat hierarchies and quick decisions.</p></li>\n  <li>\n   <p>Experienced colleagues from several countries.</p></li>\n  <li>\n   <p>Varied projects that widen both your technical and your domain knowledge.</p></li>\n  <li>\n   <p>A central Hamburg office with a view of the canal.</p>\n   <div>\n    <br>\n   </div><p></p></li>\n </ul>\n <b><b> Application Details</b></b>\n <p><b> Please send us:</b></p>\n <ul>\n  <li>\n   <p>CV</p></li>\n  <li>\n   <p>Certificates and transcripts</p></li>\n  <li>\n   <p>References</p></li>\n  <li>\n   <p>Salary expectations</p></li>\n  <li>\n   <p>Earliest possible starting date</p></li>\n </ul>\n <p><b> Contact:</b></p>\n <ul>\n  <li>\n   <p>Email: jobs@example.com</p></li>\n </ul>\n <div></div>\n <p><b><br>\n    Note:</b> Direct applicants only. No recruiting agencies, please. </p>\n</div>\n<div></div></div>",
+   "title": "Full-Stack Web Engineer (React, TypeScript, Python/Django)",
+   "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Zellwerft"
+   },
+   "jobLocation": [
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hamburg",
+      "addressCountry": "DE"
+     }
+    }
+   ],
+   "datePosted": "2026-11-13T22:33:10.583426+00:00",
+   "validThrough": "2027-11-13T21:59:10.583426+00:00",
+   "directApply": false,
+   "industry": [
+    "Software Engineering",
+    "Softwareentwicklung"
+   ],
+   "experienceRequirements": {
+    "@type": "OccupationalExperienceRequirements",
+    "monthsOfExperience": 24
+   },
+   "employmentType": "FULL_TIME"
+  }
+ ],
+ "text": "Arbeitgeber von A-Z\nKarriere-Magazin\nTools & Rechner\nFür Arbeitgeber\nJob schnappen\nFull-Stack Web Engineer (React, TypeScript, Python/Django)\n\nZellwerft\n\nHamburg\nVollzeit\n\n13.11.2026\n\nRef-Nr: XYZ-100004\n\nJetzt bewerben\nbarrierefreie Version\nWeitere interessante Jobs\nAutomatisierungsentwickler (m/w/d) - Lager & Versand\n\nBeispiel Spedition GmbH\n\nHamburg\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n1\nIT Application Manager (m/w/d)\n\nMuster International GmbH\n\nElmshorn\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n2\nAusbilder IT (m/w/d) Systemintegration\n\nProbe Bildungswerk gGmbH\n\nHamburg\n3.900 - 4.600 €/Monat\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n3\nInterviewer:in (w/m/d)\n\nUmfrage Beispiel GmbH\n\nBerlin, Hamburg, Leipzig\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n1\nWeiterbildung Geodaten (m/w/d)\n\nKartenschule Muster GmbH\n\nDeutschland\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n2\nOperations Analyst\n\nSample Vouchers Ltd\n\nTeilweise Remote\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n3\nProjektleiter Küchensoftware (m/w/d)\n\nTopf & Deckel Software GmbH & Co. KG\n\nbundesweit\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n1\nAusbildung Steuerfachangestellte (m/w/d)\n\nZahl+Werk PartG mbB\n\nElmshorn\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n2\nDualer Student (m/w/d) Angewandte Informatik\n\nKamera Beispiel GmbH\n\nHamburg\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n3\nAusbildung Fachinformatiker*in (m/w/d)\n\nStadt Musterbek\n\nMusterbek\nSchnellbewerbung\nFlexible Arbeitszeiten\nJobticket\n1\nMehr anzeigen\nSocial Media\nFacebook\nInstagram\nLinkedIn\nXing\nArbeitgeber\nStellenanzeigen schalten\nProdukte & Preise\nMediadaten\nBewerber\nAlle Stellenangebote\nJobs von A-Z\nGehaltsvergleich\nMagazin\nBewerbungsvorlagen\nKarrieretipps\n  \nGlossar\nBarrierefreiheit\nCookies\nKontakt\nAGB\nDatenschutz\nImpressum\n© 2026"
+}

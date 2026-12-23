@@ -1,0 +1,3 @@
+# Sites scout never saves from, even if they are in job-sites.txt. One per line.
+# Example (not active):
+# example.com

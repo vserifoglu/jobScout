@@ -1,0 +1,107 @@
+{
+ "url": "https://jobs.ashbyhq.com/nimbulon.example/5b7e2c94-0a1d-4f3e-9c62-7d8a41f0b2e5",
+ "title": "Senior Applied ML Engineer @ Nimbulon",
+ "referrer": "https://www.google.com/",
+ "clipped": "2026-12-01T22:41:35",
+ "manual": true,
+ "jobPosting": [
+  {
+   "@context": "https://schema.org/",
+   "@type": "JobPosting",
+   "title": "Senior Applied ML Engineer",
+   "description": "<h2><strong>About Nimbulon</strong></h2><p style=\"min-height:1.5em\">Nimbulon builds forecasting software for people who move goods: freight yards, cold-storage operators and regional post services. Our models predict arrivals, shortages and bottlenecks a few days ahead, and our customers run them on their own hardware or in the cloud of their choice.</p><p style=\"min-height:1.5em\">We are a small and curious team spread over Europe, with a few colleagues further east and west. We like written plans, short meetings and people who say early that something is stuck.</p><p style=\"min-height:1.5em\"></p><h2><strong>About the job</strong></h2><p style=\"min-height:1.5em\">Nimbulon is looking for a senior engineer who takes our forecasting models from a promising notebook to a service a dispatcher trusts at six in the morning.</p><p style=\"min-height:1.5em\">You will sit between the customer and our core team. You find out what the yard actually needs, build it, ship it and stay with it until the numbers hold up.</p><p style=\"min-height:1.5em\"></p><h2><strong>What you will do</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Own customer projects from the first site visit to the running system.</p></li><li><p style=\"min-height:1.5em\">Design data pipelines that survive late, duplicated and half-empty deliveries.</p></li><li><p style=\"min-height:1.5em\">Train, fine-tune and evaluate models, and say plainly when a simple baseline is better.</p></li><li><p style=\"min-height:1.5em\">Weigh accuracy against latency, running cost and how hard a system is to repair.</p></li><li><p style=\"min-height:1.5em\">Explain results to planners who have never heard of a loss function.</p></li><li><p style=\"min-height:1.5em\">Feed what you learn in the field back into our product and research teams.</p></li><li><p style=\"min-height:1.5em\">Review code and help newer colleagues find their feet.</p></li></ul><h2><strong>About you</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">You are fluent in English.</p></li><li><p style=\"min-height:1.5em\">You have at least five years as a hands-on engineer in machine learning or backend work.</p></li><li><p style=\"min-height:1.5em\">You have put models into production and kept them there, including the APIs around them.</p></li><li><p style=\"min-height:1.5em\">You write clear Python and know why tests matter.</p></li><li><p style=\"min-height:1.5em\">You can argue for a design and also drop it when the evidence says so.</p></li></ul><h2><strong>Ideally, you have</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Contributions to open-source tools for time series or model serving.</p></li><li><p style=\"min-height:1.5em\">Time spent in a role close to customers.</p></li><li><p style=\"min-height:1.5em\">Experience with PyTorch.</p></li></ul><h2><strong>Why join us?</strong></h2><p style=\"min-height:1.5em\">You will see your work used on real loading docks within weeks, and you will have a say in where the product goes next.</p><p style=\"min-height:1.5em\">Read more about how we work on <a href=\"https://www.nimbulon.example/careers\"><u>https://www.nimbulon.example/careers</u></a>.</p><h2><strong>What We Offer</strong></h2><p style=\"min-height:1.5em\">Thirty days of holiday, a learning budget, a laptop of your choice and local perks that differ by country, such as transport passes or meal cards.</p><p style=\"min-height:1.5em\">The current list is on our <a href=\"https://www.nimbulon.example/benefits?source=copy_link\">Benefits page</a>.</p><div><h2><strong>Privacy Policy</strong></h2><p style=\"min-height:1.5em\">We explain how we treat applicant data in our <a href=\"https://www.nimbulon.example/privacy\">Applicant Privacy Policy</a>.</p></div>",
+   "directApply": false,
+   "identifier": {
+    "@type": "PropertyValue",
+    "name": "Nimbulon",
+    "value": "5b7e2c94-0a1d-4f3e-9c62-7d8a41f0b2e5"
+   },
+   "datePosted": "2026-12-01",
+   "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nimbulon",
+    "sameAs": "https://www.nimbulon.example/",
+    "logo": "https://app.ashbyhq.com/api/images/org-theme-logo/00000000-1111-4222-8333-444444444444/55555555-6666-4777-8888-999999999999"
+   },
+   "jobLocation": [
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Munich",
+      "addressRegion": "Bavaria",
+      "addressCountry": "Germany"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Stockholm",
+      "addressCountry": "Sweden"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Luxembourg"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Switzerland"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Spain"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Amsterdam",
+      "addressCountry": "Netherlands"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Warsaw",
+      "addressCountry": "Poland"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Linz",
+      "addressCountry": "Austria"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Italy"
+     }
+    }
+   ],
+   "employmentType": "FULL_TIME"
+  }
+ ],
+ "text": "Senior Applied ML Engineer\nLOCATION\n\nMunich; Amsterdam; Linz; Luxembourg; Madrid; Marseille; Milan; Stockholm; Warsaw; Zurich\n\nEMPLOYMENT TYPE\n\nFull time\n\nDEPARTMENT\n\nDelivery\n\nOverview\nApplication\nAbout Nimbulon\n\nNimbulon builds forecasting software for people who move goods: freight yards, cold-storage operators and regional post services. Our models predict arrivals, shortages and bottlenecks a few days ahead, and our customers run them on their own hardware or in the cloud of their choice.\n\nWe are a small and curious team spread over Europe, with a few colleagues further east and west. We like written plans, short meetings and people who say early that something is stuck.\n\nAbout the job\n\nNimbulon is looking for a senior engineer who takes our forecasting models from a promising notebook to a service a dispatcher trusts at six in the morning.\n\nYou will sit between the customer and our core team. You find out what the yard actually needs, build it, ship it and stay with it until the numbers hold up.\n\nWhat you will do\n\nOwn customer projects from the first site visit to the running system.\n\nDesign data pipelines that survive late, duplicated and half-empty deliveries.\n\nTrain, fine-tune and evaluate models, and say plainly when a simple baseline is better.\n\nWeigh accuracy against latency, running cost and how hard a system is to repair.\n\nExplain results to planners who have never heard of a loss function.\n\nFeed what you learn in the field back into our product and research teams.\n\nReview code and help newer colleagues find their feet.\n\nAbout you\n\nYou are fluent in English.\n\nYou have at least five years as a hands-on engineer in machine learning or backend work.\n\nYou have put models into production and kept them there, including the APIs around them.\n\nYou write clear Python and know why tests matter.\n\nYou can argue for a design and also drop it when the evidence says so.\n\nIdeally, you have\n\nContributions to open-source tools for time series or model serving.\n\nTime spent in a role close to customers.\n\nExperience with PyTorch.\n\nWhy join us?\n\nYou will see your work used on real loading docks within weeks, and you will have a say in where the product goes next.\n\nRead more about how we work on https://www.nimbulon.example/careers.\n\nWhat We Offer\n\nThirty days of holiday, a learning budget, a laptop of your choice and local perks that differ by country, such as transport passes or meal cards.\n\nThe current list is on our Benefits page.\n\nPrivacy Policy\n\nWe explain how we treat applicant data in our Applicant Privacy Policy.\n\nApply for this Job\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure"
+}

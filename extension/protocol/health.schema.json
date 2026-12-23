@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "inbox": {
+      "title": "Inbox",
+      "type": "integer"
+    },
+    "ok": {
+      "const": true,
+      "title": "Ok",
+      "type": "boolean"
+    },
+    "protocol": {
+      "const": 1,
+      "title": "Protocol",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "ok",
+    "protocol",
+    "inbox"
+  ],
+  "title": "Health",
+  "type": "object"
+}

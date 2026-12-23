@@ -1,0 +1,98 @@
+{
+  "$defs": {
+    "Clip": {
+      "additionalProperties": false,
+      "properties": {
+        "captured_at": {
+          "format": "date-time",
+          "title": "Captured At",
+          "type": "string"
+        },
+        "job_postings": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "maxItems": 20,
+          "title": "Job Postings",
+          "type": "array"
+        },
+        "page_text": {
+          "maxLength": 1500000,
+          "title": "Page Text",
+          "type": "string"
+        },
+        "page_title": {
+          "maxLength": 2000,
+          "title": "Page Title",
+          "type": "string"
+        },
+        "protocol": {
+          "const": 1,
+          "title": "Protocol",
+          "type": "integer"
+        },
+        "referrer": {
+          "maxLength": 4000,
+          "title": "Referrer",
+          "type": "string"
+        },
+        "trigger": {
+          "enum": [
+            "auto",
+            "button"
+          ],
+          "title": "Trigger",
+          "type": "string"
+        },
+        "url": {
+          "maxLength": 4000,
+          "pattern": "^https?://\\S+$",
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "protocol",
+        "url",
+        "page_title",
+        "referrer",
+        "trigger",
+        "captured_at",
+        "job_postings",
+        "page_text"
+      ],
+      "title": "Clip",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "clip": {
+      "$ref": "#/$defs/Clip"
+    },
+    "format": {
+      "const": 1,
+      "title": "Format",
+      "type": "integer"
+    },
+    "key": {
+      "pattern": "^[0-9a-f]{16}$",
+      "title": "Key",
+      "type": "string"
+    },
+    "received_at": {
+      "format": "date-time",
+      "title": "Received At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "key",
+    "received_at",
+    "clip"
+  ],
+  "title": "StoredClip",
+  "type": "object"
+}

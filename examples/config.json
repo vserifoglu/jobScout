@@ -1,0 +1,14 @@
+{
+  "output": {
+    "dir": "job-postings"
+  },
+  "server": {
+    "port": 8765
+  },
+  "filter": {
+    "enabled": false,
+    "max_german_level": null,
+    "onsite_countries": [],
+    "remote_accept": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "url": "https://jobs.ashbyhq.com/tallyproof/c3a9e815-6d2b-4b7a-8f14-2e90d5c7a36b",
+ "title": "AI Engineer (Review Tooling) @ Tallyproof.example",
+ "referrer": "https://www.google.com/",
+ "clipped": "2026-12-02T00:41:53",
+ "manual": false,
+ "jobPosting": [
+  {
+   "@context": "https://schema.org/",
+   "@type": "JobPosting",
+   "title": "AI Engineer (Review Tooling)",
+   "description": "<h2>About Tallyproof</h2><p style=\"min-height:1.5em\">A town once budgeted a new bridge from a sheet in which one column had been summed twice. Nobody noticed for three years. By then the money was gone and the school roof still leaked.</p><p style=\"min-height:1.5em\">Mistakes like this hide in reports, tenders and grant applications every day. Text is cheap to produce now, so there is more of it to get wrong.</p><p style=\"min-height:1.5em\">Tallyproof reads a document the way a careful panel would and checks sums, sources, logic and claims before anyone acts on them.</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>A review you can act on.</strong> Each finding names the page, the line and what would fix it, ranked by how much it matters.</p></li><li><p style=\"min-height:1.5em\"><strong>Used by auditors.</strong> Twelve audit offices and 40+ city treasuries run their drafts through us.</p></li><li><p style=\"min-height:1.5em\"><strong>Beyond the public sector.</strong> Law firms, insurers and bid teams pay per review.</p></li><li><p style=\"min-height:1.5em\"><strong>Careful with data.</strong> Documents are deleted after 30 days unless a customer asks otherwise.</p></li><li><p style=\"min-height:1.5em\"><strong>Where we are.</strong> Early stage: 8 people, $2–4M raised.</p></li></ul><h2>The role</h2><p style=\"min-height:1.5em\">We build AI pipelines that are better at one narrow thing than any single model call.</p><p style=\"min-height:1.5em\">You will help us design them, measure them and make them cheaper to run.</p><h2>What matters</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>A feel for what language models get wrong.</strong> The sort that only comes from using them for hours and reading the output closely.</p></li><li><p style=\"min-height:1.5em\"><strong>Good instincts for systems.</strong> Knowing when to split a task, when to vote and when to stop.</p></li></ul><p style=\"min-height:1.5em\">You should know the basics (APIs, tool use, evaluation sets), and the rest is quick to learn.</p><h2>Who you are</h2><p style=\"min-height:1.5em\">Not necessarily a classic ML engineer. We care far more about what you have built than about where you studied.</p><p style=\"min-height:1.5em\">You write enough code to test your own ideas by the end of the afternoon.</p><p style=\"min-height:1.5em\">You enjoy proving yourself wrong.</p><h2>How to apply</h2><p style=\"min-height:1.5em\">Send your CV, one thing you built with a language model and a few lines on what surprised you to jobs@example.com.</p>",
+   "directApply": false,
+   "identifier": {
+    "@type": "PropertyValue",
+    "name": "Tallyproof.example",
+    "value": "c3a9e815-6d2b-4b7a-8f14-2e90d5c7a36b"
+   },
+   "datePosted": "2026-10-27",
+   "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Tallyproof.example",
+    "sameAs": "https://www.tallyproof.example/",
+    "logo": "https://app.ashbyhq.com/api/images/org-theme-logo/11111111-2222-4333-8444-555555555555/66666666-7777-4888-9999-aaaaaaaaaaaa"
+   },
+   "jobLocation": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "",
+     "addressCountry": "Spain"
+    }
+   },
+   "employmentType": "FULL_TIME",
+   "jobLocationType": "TELECOMMUTE",
+   "applicantLocationRequirements": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "Country",
+     "name": "Spain"
+    }
+   ]
+  }
+ ],
+ "text": "AI Engineer (Review Tooling)\nLocation\n\nSpain; United States\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nRemote\n\nDepartment\n\nEngineering\n\nOverview\nApplication\nAbout Tallyproof\n\nA town once budgeted a new bridge from a sheet in which one column had been summed twice. Nobody noticed for three years. By then the money was gone and the school roof still leaked.\n\nMistakes like this hide in reports, tenders and grant applications every day. Text is cheap to produce now, so there is more of it to get wrong.\n\nTallyproof reads a document the way a careful panel would and checks sums, sources, logic and claims before anyone acts on them.\n\nA review you can act on. Each finding names the page, the line and what would fix it, ranked by how much it matters.\n\nUsed by auditors. Twelve audit offices and 40+ city treasuries run their drafts through us.\n\nBeyond the public sector. Law firms, insurers and bid teams pay per review.\n\nCareful with data. Documents are deleted after 30 days unless a customer asks otherwise.\n\nWhere we are. Early stage: 8 people, $2–4M raised.\n\nThe role\n\nWe build AI pipelines that are better at one narrow thing than any single model call.\n\nYou will help us design them, measure them and make them cheaper to run.\n\nWhat matters\n\nA feel for what language models get wrong. The sort that only comes from using them for hours and reading the output closely.\n\nGood instincts for systems. Knowing when to split a task, when to vote and when to stop.\n\nYou should know the basics (APIs, tool use, evaluation sets), and the rest is quick to learn.\n\nWho you are\n\nNot necessarily a classic ML engineer. We care far more about what you have built than about where you studied.\n\nYou write enough code to test your own ideas by the end of the afternoon.\n\nYou enjoy proving yourself wrong.\n\nHow to apply\n\nSend your CV, one thing you built with a language model and a few lines on what surprised you to jobs@example.com.\n\nApply for this Job\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure"
+}

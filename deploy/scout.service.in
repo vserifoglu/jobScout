@@ -1,0 +1,11 @@
+[Unit]
+Description=scout: local server for the Firefox add-on
+
+[Service]
+ExecStart=@ROOT@/.venv/bin/python -I -m scout serve
+WorkingDirectory=@ROOT@
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

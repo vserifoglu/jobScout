@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "name": "scout clipper",
+  "version": "0.8.0",
+  "description": "Saves a job posting to scout when you click its button (localhost only).",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "clipper@scout-jobs",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["websiteContent", "browsingActivity"]
+      }
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "browser_style": false
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "Save this page to scout",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  }
+}

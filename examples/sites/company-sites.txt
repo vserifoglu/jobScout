@@ -1,0 +1,4 @@
+# Only needed when scout says "no company name" for a page on a company's own career site.
+# One per line: <site> = <company name>. Not for job boards: every job would get that name.
+# Example (not active):
+# careers.example.com = Example GmbH

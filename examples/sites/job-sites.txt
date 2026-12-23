@@ -1,0 +1,17 @@
+# The sites scout saves from, one per line. Add and remove lines as you like: an edit applies at
+# your next click. A site covers its subdomains, and "xing.com/jobs" covers only that part of it.
+
+# Platforms where companies publish their own jobs
+greenhouse.io
+lever.co
+ashbyhq.com
+smartrecruiters.com
+workable.com
+myworkdayjobs.com
+personio.de
+join.com
+
+# Job boards
+indeed.com
+stepstone.de
+xing.com/jobs
